@@ -1,0 +1,10 @@
+{
+  "name": "shadow-dom-workshop",
+  "private": true,
+  "scripts": {
+    "setup":  "npm install --prefix site-header && npm install --prefix shop-app",
+    "widget": "npm run watch  --prefix site-header",
+    "app":    "npm run dev    --prefix shop-app",
+    "build":  "npm run build  --prefix site-header"
+  }
+}

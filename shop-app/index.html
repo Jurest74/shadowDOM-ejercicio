@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechStore</title>
+
+    <!-- ============================================================
+         CSS DE LA TIENDA — NO MODIFICAR
+         Este es el design system propio de TechStore.
+         Va a romper cualquier componente externo que no esté protegido.
+    ============================================================ -->
+    <style>
+      /* Design system de TechStore — NO MODIFICAR */
+
+      body {
+        font-family: 'Trebuchet MS', 'Helvetica Neue', Arial, sans-serif;
+        font-size: 14px;
+        color: #1c1c1c;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      /*
+        Design system de TechStore — NO MODIFICAR.
+        Estas reglas globales aplican a toda la página.
+        El site-header las hereda sin haberlas pedido.
+      */
+
+      /* Tipografía corporativa */
+      * {
+        box-sizing: border-box;
+        font-family: 'Georgia', 'Times New Roman', serif !important;
+        letter-spacing: 1.2px !important;
+        word-spacing: 2px;
+      }
+
+      /* Color de links — paleta de marca */
+      a {
+        color: #dc2626 !important;
+        text-decoration: none;
+      }
+
+      a:hover {
+        color: #b91c1c !important;
+        text-decoration: underline;
+      }
+    </style>
+
+    <!-- El header como componente externo -->
+    <script src="/site-header.js"></script>
+  </head>
+
+  <body style="margin: 0; background: #f1f5f9;">
+
+    <!-- ============================================================
+         El tag del componente — así lo pone el cliente en su HTML
+    ============================================================ -->
+    <site-header></site-header>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <script>
+      // Verificación del ejercicio
+      const header = document.querySelector('site-header');
+
+      header?.addEventListener('nav-click', (e) => {
+        console.log('✅ nav-click recibido:', e.detail);
+      });
+      header?.addEventListener('cart-click', () => {
+        console.log('✅ cart-click recibido');
+      });
+      header?.addEventListener('login-click', () => {
+        console.log('✅ login-click recibido');
+      });
+    </script>
+  </body>
+</html>

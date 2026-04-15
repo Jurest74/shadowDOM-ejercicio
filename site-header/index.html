@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>site-header · Preview</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f1f5f9;
+        font-family: system-ui, sans-serif;
+      }
+      .preview-content {
+        max-width: 900px;
+        margin: 64px auto;
+        padding: 0 40px;
+        color: #475569;
+      }
+      .preview-content h1 {
+        font-size: 28px;
+        color: #0f172a;
+        margin: 0 0 12px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- El componente corriendo en su propio entorno limpio -->
+    <site-header></site-header>
+
+    <div class="preview-content">
+      <h1>Vista previa del componente</h1>
+      <p>
+        Este es el entorno de desarrollo del <code>&lt;site-header&gt;</code>.<br />
+        Aquí el componente se ve exactamente como fue diseñado.
+      </p>
+    </div>
+
+    <script type="module" src="/src/index.js"></script>
+
+    <script>
+      document.querySelector('site-header')?.addEventListener('nav-click', (e) => {
+        console.log('Nav click:', e.detail);
+      });
+      document.querySelector('site-header')?.addEventListener('cart-click', () => {
+        console.log('Cart click');
+      });
+      document.querySelector('site-header')?.addEventListener('login-click', () => {
+        console.log('Login click');
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "site-header",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "watch": "vite build --watch"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
